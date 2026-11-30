@@ -1397,6 +1397,6 @@
 
   .cpMain #standard .cpHead__num, .cpMain #flow .cpHead__num {
     position: relative;
-    top: -12px;
+    top: -10px;
   }
 }
