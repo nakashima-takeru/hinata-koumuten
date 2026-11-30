@@ -197,7 +197,7 @@
   }
 
   .cpMain .cpHead__title {
-    align-items: flex-start;
+    align-items: center;
     border-left: 5px solid var(--cp-main);
     display: flex;
     gap: 12px;
@@ -216,6 +216,10 @@
     letter-spacing: 0.04em;
     line-height: 1.6;
     white-space: nowrap;
+  }
+
+  .cpMain #standard .cpHead__ja {
+    text-align: center;
   }
 
   .cpMain .cpHead__catch {
@@ -260,11 +264,11 @@
   }
 
   .cpMain .cpAfterIllust {
-    height: 114px;
+    height: auto;
     left: 0.23px;
     max-width: none;
     position: absolute;
-    top: 5.71px;
+    top: 10.5px;
     width: 215px;
   }
 
@@ -319,7 +323,7 @@
   .cpMain .cpPrice__tables {
     display: flex;
     flex-direction: column;
-    gap: 32px;
+    gap: 28px;
     width: 100%;
   }
 
@@ -336,7 +340,7 @@
   }
 
   .cpMain .cpPriceTable__list {
-    padding-top: 20px;
+    padding-top: 22px;
   }
 
   .cpMain .cpPriceTable__row {
@@ -354,8 +358,8 @@
   }
 
   .cpMain .cpPriceTable__row dd {
-    align-items: flex-end;
-    line-height: 38px;
+    align-items: baseline;
+    line-height: 31px;
   }
 
   .cpMain .cpPriceTable__plus {
@@ -1062,18 +1066,11 @@
     width: 56.92%;
   }
 
-  .cpMain .cpFlowSp__art--2 img.a {
-    height: 27.13px;
-    left: 13.5px;
-    top: 13px;
-    width: 19.37px;
-  }
-
-  .cpMain .cpFlowSp__art--2 img.b {
-    height: 21.21px;
-    left: 34px;
-    top: 6px;
-    width: 17.41px;
+  .cpMain .cpFlowSp__art--2 img {
+    height: 73.63%;
+    left: 20.77%;
+    top: 12.92%;
+    width: 58.26%;
   }
 
   .cpMain .cpFlowSp__time {
@@ -1285,15 +1282,13 @@
 /* Wider phones (376-767px): keep the 375px design, but center and scale
    the fixed-width parts instead of leaving them left-aligned. */
 @media screen and (min-width: 376px) and (max-width: 767px) {
-  .cpMain .cpSection .cpContainer,
-  .cpMain .cpMv__inner {
+  .cpMain .cpSection .cpContainer, .cpMain .cpMv__inner {
     margin: 0 auto;
     max-width: 520px;
   }
 
   /* house diagram: scale with width, hotspots follow in % */
-  .cpMain .cpStdHouse,
-  .cpMain .cpStdHouse__sp {
+  .cpMain .cpStdHouse, .cpMain .cpStdHouse__sp {
     aspect-ratio: 350 / 248;
     height: auto;
     max-width: 480px;
@@ -1310,17 +1305,42 @@
     width: 100.286%;
   }
 
-  .cpMain .cpStdHot          { height: 7.863%; }
-  .cpMain .cpStdHot.is-zeh    { left: 0;       top: 0;       width: 26%; }
-  .cpMain .cpStdHot.is-solar  { left: 74.229%; top: 0;       width: 26%; }
-  .cpMain .cpStdHot.is-window { left: 0.143%;  top: 46.774%; width: 26%; }
-  .cpMain .cpStdHot.is-damper { left: 63.857%; top: 43.145%; width: 36.2%; }
-  .cpMain .cpStdHot.is-hinoki { left: 0;       top: 92.218%; width: 32.486%; }
-  .cpMain .cpStdHot.is-aqua   { left: 45%;     top: 92.339%; width: 55.057%; }
+  .cpMain .cpStdHot {
+    height: 7.863%;
+  }
+  .cpMain .cpStdHot.is-zeh {
+    left: 0;
+    top: 0;
+    width: 26%;
+  }
+  .cpMain .cpStdHot.is-solar {
+    left: 74.229%;
+    top: 0;
+    width: 26%;
+  }
+  .cpMain .cpStdHot.is-window {
+    left: 0.143%;
+    top: 46.774%;
+    width: 26%;
+  }
+  .cpMain .cpStdHot.is-damper {
+    left: 63.857%;
+    top: 43.145%;
+    width: 36.2%;
+  }
+  .cpMain .cpStdHot.is-hinoki {
+    left: 0;
+    top: 92.218%;
+    width: 32.486%;
+  }
+  .cpMain .cpStdHot.is-aqua {
+    left: 45%;
+    top: 92.339%;
+    width: 55.057%;
+  }
 
   /* figures inside boxes follow the box width */
-  .cpMain .cpSpImg,
-  .cpMain .cpSolarSp__graph {
+  .cpMain .cpSpImg, .cpMain .cpSolarSp__graph {
     height: auto;
     width: 100%;
   }
@@ -1350,8 +1370,7 @@
   }
 
   /* fixed-size diagrams: center them in the box */
-  .cpMain .cpPlanSp__list,
-  .cpMain .cpFlowSp__body {
+  .cpMain .cpPlanSp__list, .cpMain .cpFlowSp__body {
     margin: 0 auto;
     width: 291px;
   }
@@ -1362,12 +1381,21 @@
     display: none;
   }
 
-  .cpMain .cpSpImg,
-  .cpMain .cpSpImg--wide,
-  .cpMain .cpSpImg--uvalue,
-  .cpMain .cpSolarSp__graph {
+  .cpMain .cpSpImg, .cpMain .cpSpImg--wide, .cpMain .cpSpImg--uvalue, .cpMain .cpSolarSp__graph {
     align-self: center;
     margin-left: 0;
     max-width: 420px;
+  }
+}
+
+/* 02 / 04: two-line titles */
+@media screen and (max-width: 767px) {
+  .cpMain #standard .cpHead__title, .cpMain #flow .cpHead__title {
+    align-items: flex-start;
+  }
+
+  .cpMain #standard .cpHead__num, .cpMain #flow .cpHead__num {
+    position: relative;
+    top: -12px;
   }
 }

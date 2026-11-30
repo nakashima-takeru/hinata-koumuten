@@ -72,6 +72,7 @@
 .cpBtn {
   align-items: center;
   background: var(--cp-main);
+  border: 2px solid var(--cp-main);
   border-radius: 100px;
   color: #fff;
   display: inline-flex;
@@ -82,12 +83,10 @@
   letter-spacing: 0.05em;
   min-width: 280px;
   padding: 0 40px;
-  border: 2px solid var(--cp-main);
   transition: background-color 0.3s, color 0.3s;
 }
 
-.cpBtn:hover,
-.cpBtn:focus-visible {
+.cpBtn:hover, .cpBtn:focus-visible {
   background: #fff;
   color: var(--cp-main);
 }
@@ -460,11 +459,17 @@
   align-items: baseline;
   display: flex;
   line-height: 32px;
+  position: relative;
+  top: 2px;
 }
 
 .cpPriceTable__plus {
   font-size: 12px;
   margin-right: 10px;
+
+/* align the small "+" with the optical center of the 34px digits */
+  position: relative;
+  top: -0.625em;
 }
 
 .cpPriceTable__num {
@@ -476,6 +481,8 @@
 .cpPriceTable__unit {
   font-size: 14px;
   font-weight: 700;
+  position: relative;
+  top: -2px;
 }
 
 .cpPrice__arrow {
@@ -924,7 +931,6 @@
   color: var(--cp-main);
   font-size: 40px;
   font-weight: 700;
-  letter-spacing: 0.1em;
   margin-top: 3px;
 }
 
@@ -956,7 +962,6 @@
   color: var(--cp-text2);
   font-size: 32px;
   font-weight: 500;
-  letter-spacing: 0.125em;
 }
 
 .cpSolar__output dd span {
@@ -1032,20 +1037,21 @@
   background: #3e5b83;
 }
 
+/* arrow: starts 1px inside the blue box so no seam appears between them */
 .cpDmp__heads .is-blue::after {
-  border-bottom: 26px solid transparent;
-  border-left: 27px solid #3e5b83;
-  border-top: 26px solid transparent;
+  background: #3e5b83;
+  clip-path: polygon(0 0, 100% 50%, 0 100%);
   content: "";
-  left: 100%;
+  height: 100%;
+  left: calc(100% - 1px);
   position: absolute;
   top: 0;
+  width: 26px;
   z-index: 1;
 }
 
 .cpDmp__heads .is-orange {
   background: #ea5503;
-  padding-left: 27px;
 }
 
 .cpDmp__cells {
@@ -1207,11 +1213,11 @@
 }
 
 .cpSteps__item + .cpSteps__item::before {
-  border-bottom: 13px solid transparent;
-  border-left: 25px solid var(--cp-main);
-  border-top: 13px solid transparent;
+  border-bottom: 15px solid transparent;
+  border-left: 26px solid var(--cp-main);
+  border-top: 15px solid transparent;
   content: "";
-  left: -49px;
+  left: -42px;
   position: absolute;
   top: 50%;
   transform: translateY(-50%);
@@ -1277,7 +1283,7 @@
   font-size: 14px;
   font-weight: 700;
   justify-content: space-between;
-  padding: 0 30px;
+  padding: 3px 30px;
 }
 
 .cpSteps__illust {
@@ -1423,13 +1429,13 @@
 }
 
 .cpFlow__list li + li::before {
-  border-bottom: 10px solid transparent;
-  border-left: 14px solid #d2d2d2;
-  border-top: 10px solid transparent;
+  border-bottom: 15px solid transparent;
+  border-left: 15px solid #d2d2d2;
+  border-top: 15px solid transparent;
   content: "";
-  left: -38px;
+  left: -26px;
   position: absolute;
-  top: 70px;
+  top: 42%;
 }
 
 .cpFlow__icon {
@@ -1448,21 +1454,6 @@
   max-width: 96px;
 }
 
-.cpFlow__icon--2 img.a {
-  left: 41px;
-  max-height: none;
-  position: absolute;
-  top: 46px;
-  width: 40px;
-}
-
-.cpFlow__icon--2 img.b {
-  left: 72px;
-  max-height: none;
-  position: absolute;
-  top: 42px;
-  width: 35px;
-}
 
 .cpFlow__total {
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='18'%3E%3Cpath d='M0 9L14 0V18Z' fill='%23dd5411'/%3E%3C/svg%3E");
@@ -1520,10 +1511,22 @@
   max-width: none;
 }
 
-.cpSupport li:nth-child(1) .cpSupport__slot img { height: 100px; width: 101px; }
-.cpSupport li:nth-child(2) .cpSupport__slot img { height: 82px; width: 191px; }
-.cpSupport li:nth-child(3) .cpSupport__slot img { height: 102px; width: 155px; }
-.cpSupport li:nth-child(4) .cpSupport__slot img { height: 99px; width: 79px; }
+.cpSupport li:nth-child(1) .cpSupport__slot img {
+  height: 100px;
+  width: 101px;
+}
+.cpSupport li:nth-child(2) .cpSupport__slot img {
+  height: 82px;
+  width: 191px;
+}
+.cpSupport li:nth-child(3) .cpSupport__slot img {
+  height: 102px;
+  width: 155px;
+}
+.cpSupport li:nth-child(4) .cpSupport__slot img {
+  height: 99px;
+  width: 79px;
+}
 
 /* 03-05 : Figma alignment ------------------------------------------------ */
 .cpBar--gap94, .cpAfterBox, .cpBtnWrap--2 {
@@ -1565,7 +1568,7 @@
 }
 
 .cpSteps__types {
-  padding-bottom: 10px;
+  padding-bottom: 14px;
 }
 
 .cpSteps__illust {
@@ -1909,7 +1912,7 @@
 
   .cpSteps__item + .cpSteps__item::before {
     left: 50%;
-    top: -36px;
+    top: -48px;
     transform: translateX(-50%) rotate(90deg);
   }
 
@@ -1963,8 +1966,7 @@
     gap: 24px;
   }
 
-  .cpSolar__warranty,
-  .cpSolar__output {
+  .cpSolar__warranty, .cpSolar__output {
     width: 100%;
   }
 
@@ -1985,15 +1987,13 @@
   }
 
   /* Insulation */
-  .cpIns__main,
-  .cpIns__sash {
+  .cpIns__main, .cpIns__sash {
     flex: 1;
     min-width: 0;
     width: auto;
   }
 
-  .cpIns__thermo,
-  .cpIns__aqua {
+  .cpIns__thermo, .cpIns__aqua {
     width: 100%;
   }
 
@@ -2009,10 +2009,7 @@
     gap: 48px;
   }
 
-  .cpRequests li,
-  .cpRequests li:first-child,
-  .cpRequests li:last-child,
-  .cpRequests li:not(:last-child) {
+  .cpRequests li, .cpRequests li:first-child, .cpRequests li:last-child, .cpRequests li:not(:last-child) {
     flex: 1 1 0;
     min-width: 0;
     padding-right: 0;
@@ -2023,8 +2020,7 @@
     left: -25px;
   }
 
-  .cpRequests .cpRequests__h,
-  .cpRequests .cpSpec__text {
+  .cpRequests .cpRequests__h, .cpRequests .cpSpec__text {
     white-space: normal;
   }
 
@@ -2062,9 +2058,7 @@
     width: 280px;
   }
 
-  .cpHead__illust img,
-  .cpIllustPrice,
-  .cpIllustPlan {
+  .cpHead__illust img, .cpIllustPrice, .cpIllustPlan {
     max-width: 100%;
   }
 }
@@ -2095,13 +2089,11 @@
   }
 
   /* Steps stacked: keep each illustration at its design size */
-  .cpSteps__item,
-  .cpSteps__item:first-child {
+  .cpSteps__item, .cpSteps__item:first-child {
     align-items: flex-start;
   }
 
-  .cpSteps__item:first-child .cpSteps__h,
-  .cpSteps__item:first-child > .cpSpec__text {
+  .cpSteps__item:first-child .cpSteps__h, .cpSteps__item:first-child > .cpSpec__text {
     width: auto;
   }
 
@@ -2140,10 +2132,7 @@
     gap: 0;
   }
 
-  .cpRequests li,
-  .cpRequests li:first-child,
-  .cpRequests li:last-child,
-  .cpRequests li:not(:last-child) {
+  .cpRequests li, .cpRequests li:first-child, .cpRequests li:last-child, .cpRequests li:not(:last-child) {
     flex: none;
     padding: 24px 0;
     width: 100%;
@@ -2192,8 +2181,7 @@
   display: contents;
 }
 
-.cpFlow__spHead,
-.cpFlow__num {
+.cpFlow__spHead, .cpFlow__num {
   display: none;
 }
 
@@ -2224,11 +2212,26 @@
 }
 
 /* Illustration parts: explicit box size so they scale with the container */
-.cpIllustPrice__d { height: 78.84%; width: 76.46%; }
-.cpIllustPrice__f { height: 80.31%; width: 77.51%; }
-.cpIllustPrice__g { height: 32.7%;  width: 15.84%; }
-.cpIllustPlan__d  { height: 98.68%; width: 92.51%; }
-.cpIllustPlan__c  { height: 100%;   width: 100%; }
+.cpIllustPrice__d {
+  height: 78.84%;
+  width: 76.46%;
+}
+.cpIllustPrice__f {
+  height: 80.31%;
+  width: 77.51%;
+}
+.cpIllustPrice__g {
+  height: 32.7%;
+  width: 15.84%;
+}
+.cpIllustPlan__d {
+  height: 98.68%;
+  width: 92.51%;
+}
+.cpIllustPlan__c {
+  height: 100%;
+  width: 100%;
+}
 
 /* In-page links: smooth scroll (respects reduced-motion preference) */
 @media (prefers-reduced-motion: no-preference) {

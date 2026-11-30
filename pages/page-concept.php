@@ -433,7 +433,7 @@
                     <p class="cpSteps__h"><span class="cpSteps__num">2</span>建物タイプを選ぶ</p>
                     <p class="cpSpec__text">暮らし方や敷地に合わせて<br>３つのタイプからお選びいただけます</p>
                     <div class="cpSteps__types">
-                        <img src="<?php echo $img; ?>plan_types.png" alt="" width="268" height="127">
+                        <img src="<?php echo $img; ?>plan_types.png" alt="" width="261" height="81">
                         <p><span>平屋</span><span>二階建て</span><span>半二階</span></p>
                     </div>
                 </li>
@@ -528,7 +528,7 @@
                     </div>
                     <ol class="cpFlow__list">
                         <li><span class="cpFlow__icon"><img src="<?php echo $img; ?>flow_1.svg" alt=""></span><span class="cpFlow__label">資金計画</span></li>
-                        <li><span class="cpFlow__icon cpFlow__icon--2"><img class="a" src="<?php echo $img; ?>flow_2a.svg" alt=""><img class="b" src="<?php echo $img; ?>flow_2b.svg" alt=""></span><span class="cpFlow__label">プラン選択</span></li>
+                        <li><span class="cpFlow__icon"><img src="<?php echo $img; ?>flow_2.svg" alt=""></span><span class="cpFlow__label">プラン選択</span></li>
                         <li><span class="cpFlow__icon"><img src="<?php echo $img; ?>flow_3.svg" alt=""></span><span class="cpFlow__label">ご契約</span></li>
                         <li><span class="cpFlow__icon"><img src="<?php echo $img; ?>flow_4.svg" alt=""></span><span class="cpFlow__label">工事</span></li>
                         <li><span class="cpFlow__icon"><img src="<?php echo $img; ?>flow_5.svg" alt=""></span><span class="cpFlow__label">新生活スタート</span></li>
@@ -545,7 +545,7 @@
                 <div class="cpFlowSp__body">
                     <ol class="cpFlowSp__list">
                         <li><span class="cpFlowSp__icon"><span class="cpFlowSp__art cpFlowSp__art--1"><img src="<?php echo $img; ?>flow_1.svg" alt=""></span></span><span class="cpFlowSp__label"><span class="cpFlowSp__num">01</span>資金計画</span></li>
-                        <li><span class="cpFlowSp__icon"><span class="cpFlowSp__art cpFlowSp__art--2"><img class="a" src="<?php echo $img; ?>flow_2a.svg" alt=""><img class="b" src="<?php echo $img; ?>flow_2b.svg" alt=""></span></span><span class="cpFlowSp__label"><span class="cpFlowSp__num">02</span>プラン選択</span></li>
+                        <li><span class="cpFlowSp__icon"><span class="cpFlowSp__art cpFlowSp__art--2"><img src="<?php echo $img; ?>flow_2.svg" alt=""></span></span><span class="cpFlowSp__label"><span class="cpFlowSp__num">02</span>プラン選択</span></li>
                         <li><span class="cpFlowSp__icon"><span class="cpFlowSp__art cpFlowSp__art--3"><img src="<?php echo $img; ?>flow_3.svg" alt=""></span></span><span class="cpFlowSp__label"><span class="cpFlowSp__num">03</span>ご契約</span></li>
                         <li><span class="cpFlowSp__icon"><span class="cpFlowSp__art cpFlowSp__art--4"><img src="<?php echo $img; ?>flow_4.svg" alt=""></span></span><span class="cpFlowSp__label"><span class="cpFlowSp__num">04</span>工事</span></li>
                         <li><span class="cpFlowSp__icon"><span class="cpFlowSp__art cpFlowSp__art--5"><img src="<?php echo $img; ?>flow_5.svg" alt=""></span></span><span class="cpFlowSp__label"><span class="cpFlowSp__num">05</span><span>新生活<br>スタート</span></span></li>
@@ -572,7 +572,7 @@
                     <p class="cpHead__catch">合理的な設計フローで、<br class="cp-sp">家族の時間も守ります。</p>
                 </div>
                 <div class="cpHead__illust">
-                    <img class="cpAfterIllust" src="<?php echo $img; ?>after_illust.png" alt="" width="280" height="148">
+                    <img class="cpAfterIllust" src="<?php echo $img; ?>after_illust.png" alt="" width="280" height="142">
                 </div>
             </div>
             <div class="cpLead cp-only-pc">
